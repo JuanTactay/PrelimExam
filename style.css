@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/*Navigation*/
+nav {
+    background-color: #333;
+    padding: 10px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #f58f82;
+}
+
+/*Section*/
+section {
+    background: #fff;
+    padding: 30px;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #222;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/*Product*/
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/*Gallery*/
+section img {
+    width: 100%;
+    max-width: 350px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/*Contact*/
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    background-color: #333;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #555;
+}
+
+/*Thank You*/
+body.thankyou {
+    text-align: center;
+    padding-top: 100px;
+}
+
+body.thankyou section {
+    box-shadow: none;
+    background: none;
+}
